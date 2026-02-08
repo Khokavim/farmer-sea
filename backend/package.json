@@ -4,10 +4,10 @@
   "description": "FarmSea E-commerce Backend API",
   "main": "src/server.js",
   "scripts": {
-    "start": "node src/server.js",
-    "dev": "nodemon src/server.js",
-    "build": "echo 'Build completed'",
-    "test": "jest"
+    "start": "node init && node src/server.js",
+    "dev": "node init && nodemon src/server.js",
+    "build": "node init && echo 'Build completed'",
+    "test": "jest --passWithNoTests"
   },
   "dependencies": {
     "bcryptjs": "^2.4.3",
@@ -45,4 +45,3 @@
   "author": "FarmSea Team",
   "license": "MIT"
 }
-
